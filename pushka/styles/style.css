@@ -1,0 +1,190 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-family: "Mulish", sans-serif;
+}
+
+header {
+  background-color: rgba(173, 216, 230, 0.582);
+  color: rgba(0, 0, 255, 0.416);
+  margin-bottom: 50px;
+  width: 100%;
+  padding: 30px 0;
+}
+header h1 {
+  text-align: center;
+}
+
+button {
+  background-color: rgba(173, 216, 230, 0.582);
+  border: none;
+  padding: 5px 10px;
+  border-radius: 1px;
+}
+
+button:hover {
+  background-color: rgba(0, 0, 255, 0.416);
+  transition: ease-in-out 0.2s;
+  color: white;
+}
+
+.edit-icon {
+  margin-left: 10px;
+  color: grey;
+  font-size: 14px;
+}
+
+.pushka {
+  width: 75vw;
+  margin: auto;
+}
+.pushka p {
+  margin-bottom: 10px;
+}
+.pushka .bar-container {
+  width: 100%;
+  height: 10px;
+  background-color: rgba(173, 216, 230, 0.582);
+  margin: auto;
+}
+.pushka .bar-container .bar {
+  max-width: 100%;
+  height: 10px;
+  background-color: rgba(0, 0, 255, 0.416);
+}
+
+.pledge .amount {
+  text-align: center;
+  padding: 30px 0;
+  font-size: 50px;
+}
+.pledge .amount-input {
+  width: 100vw;
+  margin: auto;
+  font-size: 50px;
+  text-align: center;
+  border: none;
+}
+.pledge .amount-input:focus {
+  outline: none;
+}
+.pledge .pledge-amounts {
+  width: 75%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: auto;
+}
+
+.set-btn-form {
+  padding: 30px;
+  width: 50%;
+  margin: auto;
+}
+.set-btn-form input {
+  width: 100%;
+  padding: 5px;
+  margin-bottom: 14px;
+}
+
+.customValue {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px -10px black;
+  background-color: white;
+  width: 65%;
+}
+.customValue input {
+  padding: 10px 5px;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+.customValue .error {
+  color: red;
+  text-align: left;
+  font-size: 15px;
+  display: none;
+}
+
+.donate {
+  margin: auto;
+  text-align: center;
+}
+.donate .donate-btn {
+  margin-top: 30px;
+  width: 80%;
+  font-size: 20px;
+  padding: 10px 0;
+}
+
+.history {
+  padding-top: 25px;
+  width: 400px;
+  margin: auto;
+  text-align: start;
+}
+.history .history-notes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.history form {
+  width: 80%;
+  margin: auto;
+}
+.history form p {
+  margin-bottom: 7px;
+}
+.history form input:nth-child(even) {
+  padding: 5px;
+  font-size: 17px;
+  width: 60%;
+}
+.history form:nth-child(odd) {
+  padding-bottom: 7px;
+}
+
+.transactions h2 {
+  text-align: center;
+  margin: 50px 0 30px 0;
+}
+.transactions .transaction-error {
+  text-align: center;
+  color: rgba(0, 0, 255, 0.416);
+}
+.transactions .transaction {
+  width: 90%;
+  margin: auto;
+  padding: 10px;
+}
+.transactions .transaction .transaction-date {
+  color: rgba(0, 0, 0, 0.54);
+  font-size: 13px;
+}
+.transactions .transaction .transaction-orginization {
+  font-size: 20px;
+  margin: 10px 0;
+}
+.transactions .transaction .transaction-amount {
+  color: rgba(0, 0, 0, 0.54);
+}
+.transactions .transaction:nth-child(even) {
+  border: solid 0.5px rgba(0, 0, 0, 0.06);
+}
+.transactions .transaction:nth-child(odd) {
+  background-color: rgba(173, 216, 230, 0.238);
+}
+
+footer {
+  text-align: center;
+  margin-top: 100px;
+}
+footer p {
+  color: rgba(173, 216, 230, 0.582);
+}/*# sourceMappingURL=style.css.map */

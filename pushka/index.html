@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://kit.fontawesome.com/aa27190f4e.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="/styles/style.css" />
+    <title>ePushka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
+  </head>
+  <body id="page">
+    <header class="header glass">
+      <h1>E - PUSHKA</h1>
+    </header>
+
+    <div id="pushka" class="pushka glass">
+      <p>Completed: <span id="percenateEl">0</span>%</p>
+      <p>
+        Goal: $<span id="goal">0</span><span><i id="goalBtn" class="edit-icon fa-solid fa-pen"></i></span>
+      </p>
+      <p>Donated: $<span id="donatedDisplay">0</span></p>
+      <button id="deleteBtn">Empty</button>
+      <br />
+      <br />
+
+      <div class="bar-container">
+        <div id="bar" class="bar"></div>
+      </div>
+    </div>
+
+    <section id="pledge" class="pledge glass">
+      <div id="amount" class="amount">$0</div>
+      <div class="pledge-amounts">
+        <button id="setBtn1">$1</button>
+        <button id="setBtn2">$18</button>
+        <button id="setBtn3">$36</button>
+        <button id="customBtn">Custom</button>
+      </div>
+    </section>
+
+    <div id="donateBtnDiv" class="donate glass">
+      <button id="donateBtn" class="donate-btn">Donate</button>
+    </div>
+
+    <div class="history" id="history">
+      <form class="history-form">
+        <input id="notesCheckbox" type="checkbox" />
+        <label for="notesCheckbox">Add Notes</label>
+      </form>
+      <form id="notesInput">
+        <p>Enter the organization your donating to:</p>
+        <input id="noteValue" type="text" placeholder="" />
+      </form>
+    </div>
+
+    <section id="transactions" class="transactions">
+      <h2>Transaction History</h2>
+      <p id="transactionError" class="transaction-error">No transaction history</p>
+    </section>
+
+    <section id="setCustomForm" class="customValue">
+      <p>Enter Custom Amount</p>
+      <br />
+      <form>
+        <input id="customInput" type="number" placeholder="Enter Amount" />
+        <p class="error" id="customErrMsg">Amount can't be below 0</p>
+        <br />
+        <button class="cancel-btn">Cancel</button>
+        <button id="setCustomBtn">Set</button>
+      </form>
+    </section>
+
+    <section id="setGoalForm" class="customValue glass1">
+      <p>Enter Goal Amount</p>
+      <br />
+      <form>
+        <input id="goalInput" type="number" placeholder="Enter Amount" />
+        <p class="error" id="goalErrMsg">Goal can't be below 0</p>
+        <br />
+        <button class="cancel-btn">Cancel</button>
+        <button id="setGoalBtn">Set Goal</button>
+      </form>
+    </section>
+
+    <section id="greaterThenGoalMsg" class="customValue">
+      <form>
+        <p>Only $<span id="goalLeft1" class="goal-left"></span> left till your goal</p>
+        <br />
+        <button class="cancel-btn">Cancel</button>
+        <button id="giveGoalBtn" class="goal-left">Give $<span id="goalLeft2"></span></button>
+        <button id="changeGoalBtn">Change Goal</button>
+      </form>
+    </section>
+    <!-- reset localstorage -->
+    <!-- <section class="customValue">
+      <form>
+        <p>Are you sure you want to reset storage</p>
+        <br />
+        <button>Cancel</button>
+        <button>Yes</button>
+      </form>
+    </section> -->
+
+    <footer class="footer glass">
+      <p id="resetLs">App Version 1.4.2</p>
+    </footer>
+
+    <script src="main.js"></script>
+    <!-- <script src="test.js"></script> -->
+  </body>
+</html>
